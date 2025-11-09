@@ -1,0 +1,181 @@
+[
+  {
+    "id": 1,
+    "image": "./images/salade-cesar.jpg",
+    "name": "Salade César",
+    "category": "Entrée",
+    "description": "Salade croquante avec poulet grillé, parmesan et sauce césar maison.",
+    "price": 6.5,
+    "size": ["S", "M", "L"],
+    "availability": true
+  },
+  {
+    "id": 2,
+    "image": "./images/soup-oignon.jpg",
+    "name": "Soupe à l’oignon",
+    "category": "Entrée",
+    "description": "Soupe traditionnelle française avec croûtons et fromage fondu.",
+    "price": 5.0,
+    "size": ["M"],
+    "availability": true
+  },
+  {
+    "id": 3,
+    "image": "./images/bruschetta.jpg",
+    "name": "Bruschetta",
+    "category": "Entrée",
+    "description": "Tranches de pain grillé garnies de tomates fraîches, ail et huile d’olive.",
+    "price": 4.5,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 4,
+    "image": "./images/margherita.jpg",
+    "name": "Pizza Margherita",
+    "category": "Plat",
+    "description": "Pizza traditionnelle avec sauce tomate, mozzarella et basilic frais.",
+    "price": 8.99,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 5,
+    "image": "./images/carbonara",
+    "name": "Pâtes Carbonara",
+    "category": "Plat",
+    "description": "Spaghetti crémeux avec lardons, œuf et parmesan.",
+    "price": 10.5,
+    "size": ["S", "M", "L"],
+    "availability": true
+  },
+  {
+    "id": 6,
+    "image": "./images/gourmet",
+    "name": "Burger Gourmet",
+    "category": "Plat",
+    "description": "Burger maison avec steak frais, cheddar, oignons caramélisés et sauce spéciale.",
+    "price": 12.0,
+    "size": ["M", "L"],
+    "availability": true
+  },
+  {
+    "id": 7,
+    "image": "./images/frites",
+    "name": "Steak Frites",
+    "category": "Plat",
+    "description": "Steak tendre servi avec des frites croustillantes et sauce au poivre.",
+    "price": 14.0,
+    "size": ["M", "L"],
+    "availability": true
+  },
+  {
+    "id": 8,
+    "image": "./images/champignons",
+    "name": "Risotto aux champignons",
+    "category": "Plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L"],
+    "availability": true
+  },
+  {
+    "id": 9,
+    "image": "./images/crepe",
+    "name": "Crêpe au chocolat",
+    "category": "Dessert",
+    "description": "Crêpe moelleuse garnie de sauce chocolat et noisettes.",
+    "price": 4.0,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 10,
+    "image": "./images/tiramisu",
+    "name": "Tiramisu",
+    "category": "Dessert",
+    "description": "Dessert italien à base de mascarpone, café et cacao.",
+    "price": 5.5,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 11,
+    "image": "./images/fruits-rouge",
+    "name": "Cheesecake aux fruits rouges",
+    "category": "Dessert",
+    "description": "Gâteau crémeux sur base biscuitée avec coulis de fruits rouges.",
+    "price": 5.9,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 12,
+    "image": "./images/chocolat",
+    "name": "Mousse au chocolat",
+    "category": "Dessert",
+    "description": "Mousse légère et onctueuse au chocolat noir.",
+    "price": 4.5,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 13,
+    "image": "./images/espresso",
+    "name": "Café Espresso",
+    "category": "Boisson",
+    "description": "Café serré italien, parfait après le repas.",
+    "price": 2.0,
+    "size": ["S"],
+    "availability": true
+  },
+  {
+    "id": 14,
+    "image": "./images/frais",
+    "name": "Jus d’orange frais",
+    "category": "Boisson",
+    "description": "Jus d’orange pressé à la main, 100% naturel.",
+    "price": 3.5,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 15,
+    "image": "./images/fraise-banane",
+    "name": "Smoothie fraise-banane",
+    "category": "Boisson",
+    "description": "Mélange rafraîchissant de fraise, banane et yaourt.",
+    "price": 4.5,
+    "size": ["M", "L"],
+    "availability": true
+  },
+  {
+    "id": 16,
+    "image": "./images/glace-maison",
+    "name": "Thé glacé maison",
+    "category": "Boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["M", "L"],
+    "availability": true
+  },
+  {
+    "id": 17,
+    "image": "./images/tomates",
+    "name": "Soupe froide de tomates",
+    "category": "Entrée",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M"],
+    "availability": true
+  },
+  {
+    "id": 18,
+    "name": "./images/creme-brulee",
+    "category": "Dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M"],
+    "availability": true
+  }
+]
