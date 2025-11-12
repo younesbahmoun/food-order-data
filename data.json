@@ -1,39 +1,39 @@
 [
   {
     "id": 1,
-    "image": "./images/salade-cesar.jpg",
+    "image": "./images/salade-cesar.png",
     "name": "Salade César",
-    "category": "Entrée",
+    "category": "entree",
     "description": "Salade croquante avec poulet grillé, parmesan et sauce césar maison.",
     "price": 6.5,
-    "size": ["S", "M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 2,
-    "image": "./images/soup-oignon.jpg",
+    "image": "./images/soup-oignon.png",
     "name": "Soupe à l’oignon",
-    "category": "Entrée",
+    "category": "entree",
     "description": "Soupe traditionnelle française avec croûtons et fromage fondu.",
     "price": 5.0,
-    "size": ["M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 3,
-    "image": "./images/bruschetta.jpg",
+    "image": "./images/bruschetta.png",
     "name": "Bruschetta",
-    "category": "Entrée",
+    "category": "entree",
     "description": "Tranches de pain grillé garnies de tomates fraîches, ail et huile d’olive.",
     "price": 4.5,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 4,
-    "image": "./images/margherita.jpg",
+    "image": "./images/margherita.png",
     "name": "Pizza Margherita",
-    "category": "Plat",
+    "category": "plat",
     "description": "Pizza traditionnelle avec sauce tomate, mozzarella et basilic frais.",
     "price": 8.99,
     "size": ["S", "M", "L", "XL"],
@@ -41,141 +41,459 @@
   },
   {
     "id": 5,
-    "image": "./images/carbonara",
+    "image": "./images/carbonara.png",
     "name": "Pâtes Carbonara",
-    "category": "Plat",
+    "category": "plat",
     "description": "Spaghetti crémeux avec lardons, œuf et parmesan.",
     "price": 10.5,
-    "size": ["S", "M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 6,
-    "image": "./images/gourmet",
+    "image": "./images/gourmet.png",
     "name": "Burger Gourmet",
-    "category": "Plat",
+    "category": "plat",
     "description": "Burger maison avec steak frais, cheddar, oignons caramélisés et sauce spéciale.",
     "price": 12.0,
-    "size": ["M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 7,
-    "image": "./images/frites",
+    "image": "./images/frites.png",
     "name": "Steak Frites",
-    "category": "Plat",
+    "category": "plat",
     "description": "Steak tendre servi avec des frites croustillantes et sauce au poivre.",
     "price": 14.0,
-    "size": ["M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 8,
-    "image": "./images/champignons",
+    "image": "./images/margherita.png",
     "name": "Risotto aux champignons",
-    "category": "Plat",
+    "category": "plat",
     "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
     "price": 11.5,
-    "size": ["S", "M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 9,
-    "image": "./images/crepe",
+    "image": "./images/crepe.png",
     "name": "Crêpe au chocolat",
-    "category": "Dessert",
+    "category": "dessert",
     "description": "Crêpe moelleuse garnie de sauce chocolat et noisettes.",
     "price": 4.0,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 10,
-    "image": "./images/tiramisu",
+    "image": "./images/tiramisu.png",
     "name": "Tiramisu",
-    "category": "Dessert",
-    "description": "Dessert italien à base de mascarpone, café et cacao.",
+    "category": "dessert",
+    "description": "dessert italien à base de mascarpone, café et cacao.",
     "price": 5.5,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 11,
-    "image": "./images/fruits-rouge",
+    "image": "./images/fruits-rouge.png",
     "name": "Cheesecake aux fruits rouges",
-    "category": "Dessert",
+    "category": "dessert",
     "description": "Gâteau crémeux sur base biscuitée avec coulis de fruits rouges.",
     "price": 5.9,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 12,
-    "image": "./images/chocolat",
+    "image": "./images/chocolat.png",
     "name": "Mousse au chocolat",
-    "category": "Dessert",
+    "category": "dessert",
     "description": "Mousse légère et onctueuse au chocolat noir.",
     "price": 4.5,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 13,
-    "image": "./images/espresso",
+    "image": "./images/espresso.png",
     "name": "Café Espresso",
-    "category": "Boisson",
+    "category": "boisson",
     "description": "Café serré italien, parfait après le repas.",
     "price": 2.0,
-    "size": ["S"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 14,
-    "image": "./images/frais",
+    "image": "./images/frais.png",
     "name": "Jus d’orange frais",
-    "category": "Boisson",
+    "category": "boisson",
     "description": "Jus d’orange pressé à la main, 100% naturel.",
     "price": 3.5,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 15,
-    "image": "./images/fraise-banane",
+    "image": "./images/fraise-banane.png",
     "name": "Smoothie fraise-banane",
-    "category": "Boisson",
+    "category": "boisson",
     "description": "Mélange rafraîchissant de fraise, banane et yaourt.",
     "price": 4.5,
-    "size": ["M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 16,
-    "image": "./images/glace-maison",
+    "image": "./images/glace-maison.png",
     "name": "Thé glacé maison",
-    "category": "Boisson",
+    "category": "boisson",
     "description": "Thé noir infusé avec citron et menthe fraîche.",
     "price": 3.0,
-    "size": ["M", "L"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 17,
-    "image": "./images/tomates",
+    "image": "./images/tomates.png",
     "name": "Soupe froide de tomates",
-    "category": "Entrée",
+    "category": "entree",
     "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
     "price": 4.8,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   },
   {
     "id": 18,
-    "name": "./images/creme-brulee",
-    "category": "Dessert",
+    "image": "./images/crepe.png",
+    "name": "creme brulee",
+    "category": "dessert",
     "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
     "price": 5.0,
-    "size": ["S", "M"],
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+
+
+
+
+  {
+    "id": 19,
+    "image": "./images/salade-cesar.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 20,
+    "image": "./images/tomates.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 21,
+    "image": "./images/tomates.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 22,
+    "image": "./images/tomates.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 23,
+    "image": "./images/salade-cesar.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 24,
+    "image": "./images/tomates.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 25,
+    "image": "./images/tomates.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 26,
+    "image": "./images/salade-cesar.png",
+    "name": "Soupe froide de tomates",
+    "category": "entree",
+    "description": "Soupe rafraîchissante de tomates et herbes fraîches, servie froide.",
+    "price": 4.8,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+
+
+
+
+  {
+    "id": 39,
+    "image": "./images/champignons.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 40,
+    "image": "./images/champignons.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 41,
+    "image": "./images/champignons.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 42,
+    "image": "./images/margherita.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 43,
+    "image": "./images/champignons.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 44,
+    "image": "./images/champignons.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 45,
+    "image": "./images/margherita.png",
+    "name": "Risotto aux champignons",
+    "category": "plat",
+    "description": "Riz crémeux aux champignons, parmesan et huile de truffe.",
+    "price": 11.5,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+
+
+
+
+  {
+    "id": 58,
+    "image": "./images/creme-brulee.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 59,
+    "image": "./images/creme-brulee.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 60,
+    "image": "./images/creme-brulee.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 61,
+    "image": "./images/crepe.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 62,
+    "image": "./images/creme-brulee.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 63,
+    "image": "./images/creme-brulee.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 64,
+    "image": "./images/crepe.png",
+    "name": "creme brulee",
+    "category": "dessert",
+    "description": "Crème onctueuse à la vanille avec croûte caramélisée.",
+    "price": 5.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+
+
+
+
+  {
+    "id": 77,
+    "image": "./images/espresso.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 78,
+    "image": "./images/glace-maison.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 79,
+    "image": "./images/glace-maison.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 80,
+    "image": "./images/glace-maison.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 81,
+    "image": "./images/espresso.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 82,
+    "image": "./images/glace-maison.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 83,
+    "image": "./images/glace-maison.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
+    "availability": true
+  },
+  {
+    "id": 84,
+    "image": "./images/espresso.png",
+    "name": "Thé glacé maison",
+    "category": "boisson",
+    "description": "Thé noir infusé avec citron et menthe fraîche.",
+    "price": 3.0,
+    "size": ["S", "M", "L", "XL"],
     "availability": true
   }
+
 ]
